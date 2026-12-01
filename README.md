@@ -1,3 +1,7 @@
+> **This repository has moved.** Development continues on
+> [opencommit.eu/THectic/BypassNRO](https://opencommit.eu/THectic/BypassNRO).
+> Issues and pull requests here are no longer monitored.
+
 # Bypass NRO
 
 Set up Windows 11 with a **local account**, without a Microsoft account.
